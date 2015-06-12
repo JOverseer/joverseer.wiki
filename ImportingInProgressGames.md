@@ -8,11 +8,11 @@ Suppose your game is already well under way, and you have a dozen or more turns,
 
 So, let's suppose you have a game under way with a lot of turns. Let's also suppose that your turns are organized in a way similar to the one shown below:
 
-![http://joverseer.googlecode.com/svn/wiki/images/jov.import-dir-tree.game-tree.jpg](http://joverseer.googlecode.com/svn/wiki/images/jov.import-dir-tree.game-tree.jpg)
+![import directory tree](images/jov.import-dir-tree.game-tree.jpg)
 
 Simply pick the Import Game Dir Tree option from the Game menu, point it to the folder containing all your turns (g26 in the example above), and sit back as JOverseer proceeds to import all your turns.
 
-![http://joverseer.googlecode.com/svn/wiki/images/jov-import-dir-tree.menu-opt.jpg](http://joverseer.googlecode.com/svn/wiki/images/jov-import-dir-tree.menu-opt.jpg)
+![import menu option](images/jov-import-dir-tree.menu-opt.jpg)
 
 
 # Turn Names #
