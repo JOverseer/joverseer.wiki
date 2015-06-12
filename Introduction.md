@@ -42,7 +42,7 @@ JOverseer automatically parses the information retrieved from the turn files, co
 
 Here is a screenshot of JOverseer in action:
 
-![http://joverseer.googlecode.com/svn/wiki/images/joverseer-sshot1.jpg](http://joverseer.googlecode.com/svn/wiki/images/joverseer-sshot1.jpg)
+![screenshot](images/joverseer-sshot1.jpg)
 
 ## Other Features ##
 JOverseer offers several other advanced features to help the player.
