@@ -2,7 +2,7 @@
 
 The map displays various kinds of information. More specifically, each hex displays:
 
-| The terrain, using the background color of the hex | ![http://joverseer.googlecode.com/svn/wiki/images/jov.map.plains.jpg](http://joverseer.googlecode.com/svn/wiki/images/jov.map.plains.jpg) |
+| The terrain, using the background color of the hex | ![plains](images/jov.map.plains.jpg) |
 |:---------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------|
 | The hex features, such as rivers, bridges and roads | ![http://joverseer.googlecode.com/svn/wiki/images/jov.map.hex-features.jpg](http://joverseer.googlecode.com/svn/wiki/images/jov.map.hex-features.jpg) |
 | Not visible hexes (i.e. not reported on the map and not seen by recon/scry) are shown with dashed lines | ![http://joverseer.googlecode.com/svn/wiki/images/jov.map.unseen-hex-dashes.jpg](http://joverseer.googlecode.com/svn/wiki/images/jov.map.unseen-hex-dashes.jpg) |
