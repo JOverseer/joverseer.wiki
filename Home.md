@@ -12,11 +12,11 @@ The source code is still hosted here, but from now on downloads will be found at
 **The latest version is 1.14, released on November 26, 2015.**
    * A new installer for Windows [http://middleearthgames.com/down/joverseer-setup-1.14.0.exe], and write access to the install directory is not needed when *running* jOverseer. Hence the install to Program Files directory should now work OK.
 		 
-        Widespread changes to improve support for different countries and languages (locales).
+* Widespread changes to improve support for different countries and languages (locales).
 
-	The only versions available are for Spanish readers and Italian readers. Orderchecker is not included, and the orders themselves are still in English.
+* The only versions available are for Spanish readers and Italian readers. Orderchecker is not included, and the orders themselves are still in English.
 		
-	OrderChecker is now packaged as a single java .jar file. If you tweaked the data files that it used then you will need to update the orderchecker.jar file.
+* OrderChecker is now packaged as a single java .jar file. If you tweaked the data files that it used then you will need to update the orderchecker.jar file.
 
 See the Changelog for more details of bugs fixed.
 
@@ -36,7 +36,8 @@ Windows users can now run **jOverseer.exe** which replaces the old batch file an
 
 **Mailing Lists - Getting Involved**
 
-To ask questions, offer suggestions, or report bugs please use the [JOverseer Yahoo Group](http://games.groups.yahoo.com/group/JOverseer/). To join the group please email me (m s c o o n @ g m a i l . c o m), Brad Brunet or Clint Oldridge, or submit a request to join at the group page.
+To ask questions, offer suggestions, or report bugs please use the [JOverseer Yahoo Group](http://games.groups.yahoo.com/group/JOverseer/). 
+To join the group please email me (m s c o o n @ g m a i l . c o m), Brad Brunet or Clint Oldridge, or submit a request to join at the group page.
 
 
 **Read the Documentation - Wiki Pages**
