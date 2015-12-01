@@ -13,3 +13,17 @@ If you are running an older version, then you will need to fetch the file from t
 http://www.middleearthgames.com/software/joverseer/latestbetaupdate.zip
 
 Download it, and unzip it over an existing jOverseer install.
+
+# Stable release location
+The matching RSS channel and download location for the stable releases is:
+http://www.middleearthgames.com/software/joverseer/feed.xml
+http://www.middleearthgames.com/software/joverseer/url.html
+
+# Forcing an update
+Normally jOverseer will only check for updates once every two weeks or so.
+
+To force an update, run the following from the jOverseer directory.
+> jOverseerUpdater.exe
+
+or to get the beta:
+> jOverseerUpdater.exe http://www.middleearthgames.com/software/joverseer/betaurl.html
