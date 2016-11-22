@@ -22,9 +22,13 @@ http://www.middleearthgames.com/software/joverseer/url.html
 # Forcing an update
 Normally jOverseer will only check for updates once every two weeks or so.
 
-To force an update, run the following from the jOverseer directory.
+To force an update, on windows run the following from the jOverseer directory.
 > jOverseerUpdater.exe
+or for macs and linux
+> java -jar update.jar http://www.middleearthgames.com/software/joverseer/url.html
 
 or to get the beta: (from the command line in the jOverseer directory)
 > jOverseerUpdater.exe http://www.middleearthgames.com/software/joverseer/betaurl.html
+or for macs and linux
+> java -jar update.jar http://www.middleearthgames.com/software/joverseer/betaurl.html
 
