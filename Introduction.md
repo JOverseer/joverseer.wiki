@@ -58,4 +58,4 @@ JOverseer first beta version was made available in May 2007. JOverseer was offic
 
 Currently it supports 1650, 2950, BOFA, Untold War and FA games.
 
-JOverseer is being developed by Marios Skounakis.
+JOverseer was origninally developed by Marios Skounakis.
