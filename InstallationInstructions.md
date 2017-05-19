@@ -5,13 +5,35 @@ _These instructions apply to version 1.0.12 and later_
 Java version 1.6 (aka 'Java 6') or later is required.
 You can download java for your computer [here](http://www.java.com).
 
-To install JOverseer on Windows:
+## Windows
+### Install
   1. Download and run the setup program [joverseer-1.0.12-setup.exe](http://www.middleearthgames.com/software/joverseer/joverseer-1.0.12-setup.exe).
+  It installs in C:\Program Files\
 
+### Starting
+  To run jOverseer, find the jOverseer shortcut located under Start Menu->jOverseer
 
-To install jOverseer on linux/unix/Mac
+## Linux/*nix
+### Install
   1. Download the zip package [joverseer-libraries-v1.0.12.zip](http://www.middleearthgames.com/software/joverseer/joverseer-libraries-v1.0.12.zip). Unzip to your preferred folder (i.e. desktop\JOverseer)
 
-  1. Download and read the User Guide!
+### Starting
+  On linux / unix, run **unix-launcher.sh** located in the installed directory.
 
-To run JOverseer, on Windows run **jOverseer.exe**. On linux / unix / Mac OS, run **unix-launcher.sh**.
+## MacOS
+### Install
+  1. jOverseer is **not** available from the Mac Store. (Apple insist on developers bundling a large java runtime with their java applications)
+  2. Check that 'Gatekeeper' on your computer has permission to install software from 'anywhere'. You can change it back after you have installed jOverseer.
+  Open the System Preferences window — click the Apple icon at the top-left corner of your screen or click the System Preferences icon on your dock.
+  Click the Security & Privacy icon.
+  If the section 'Allow apps downloaded from' option is set to 'Anywhere' then you don't need to do any more, so close the window and skip to downloading the file.
+  Otherwise, Click on the lock icon at the bottom left of the window, and enter your password.
+  Then Click on the 'Anywhere' option.
+  2. Download the package file [jOverseer15.4.pkg](http://www.middleearthgames.com/software/joverseer/jOverseer15.4.pkg)
+  3. Click on the download package, and it should install.
+  4. The installer will see if you have a suitable version of java installed, and will let you know if you need to download and install one.
+
+## Starting
+ Just Click on the jOverseer icon, found under 'Other' in the Launchpad.
+
+ Now you can go back and set Gatekeeper to 'Allow only apps downloaded from' a more secure option.
