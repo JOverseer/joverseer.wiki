@@ -1,6 +1,7 @@
 ## JOverseer is powered by: ##
+  * **Spring framework** (http://projects.spring.io/spring-framework/)
 
-  * **Spring Rich Client Project** (http://www.springframework.org/spring-rcp)
+  * **Spring Rich Client Project** (http://spring-rich-c.sourceforge.net/1.1.0/index.html)
 
   * **JIDE** (http://www.jidesoft.com)
 
