@@ -7,7 +7,7 @@ You can download java for your computer [here](http://www.java.com).
 
 ## Windows
 ### Install
-  Download and run the setup program [joverseer-setup-1.14.0.exe](http://www.middleearthgames.com/software/joverseer/joverseer-setup-1.14.0.exe).
+  Download and run the setup program [joverseer-setup-1.16.0.exe](http://www.middleearthgames.com/software/joverseer/joverseer-setup-1.16.0.exe).
   It installs in C:\Program Files\
 
 ### Starting
@@ -32,7 +32,7 @@ You can download java for your computer [here](http://www.java.com).
     3. If the section 'Allow apps downloaded from' option is set to 'Anywhere' then you don't need to do any more, so close the window and skip to downloading the file.
     4. Otherwise, Click on the lock icon at the bottom left of the window, and enter your password.
     5. Then Click on the 'Anywhere' option.
-  1. Download the package file [jOverseer1.15.4.pkg](http://www.middleearthgames.com/software/joverseer/jOverseer15.4.pkg)
+  1. Download the package file [jOverseer1.16.0.pkg](http://www.middleearthgames.com/software/joverseer/jOverseer16.0.pkg)
   1. Click on the download package, and it should install.
   1. The installer will see if you have a suitable version of java installed, and will let you know if you need to download and install one.
 
