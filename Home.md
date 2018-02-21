@@ -7,7 +7,7 @@ JOverseer is a desktop application which aims to assist players of the Middle Ea
 **Downloading**
 
 Due to abuse, Google Code no longer permits new downloads.
-The source code is still hosted here, but from now on downloads will be found at http://www.middleearthgames.com/soov.html.
+The source code is still hosted here, but from now on downloads will be found at http://www.middleearthgames.com/gamingsoftware/.
 
 **The latest version is 1.14, released on November 26, 2015.**
    * A new installer for Windows [http://middleearthgames.com/down/joverseer-setup-1.14.0.exe], and write access to the install directory is not needed when *running* jOverseer. Hence the install to Program Files directory should now work OK.
