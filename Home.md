@@ -16,7 +16,7 @@ The source code is still hosted here, but from now on downloads will be found at
 See the Changelog for more details of bugs fixed.
 
 **Updating**
-Version 1.0.12 now includes some better updating technology.
+
 To spot new versions, the updater will visit the RSS feed http://www.middleearthgames.com/software/joverseer/feed.xml once a week.
 If it finds a new version, then it will notify you, show you what's changed and ask if you want to update. If you do, then it will download and install it.
 Updates are currently about 2MB instead of the 15MB for the full install.
