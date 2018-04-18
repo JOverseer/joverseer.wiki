@@ -9,15 +9,10 @@ JOverseer is a desktop application which aims to assist players of the Middle Ea
 Due to abuse, Google Code no longer permits new downloads.
 The source code is still hosted here, but from now on downloads will be found at http://www.middleearthgames.com/gamingsoftware/.
 
-**The latest version is 1.14, released on November 26, 2015.**
-   * A new installer for Windows [http://middleearthgames.com/down/joverseer-setup-1.14.0.exe], and write access to the install directory is not needed when *running* jOverseer. Hence the install to Program Files directory should now work OK.
-		 
-* Widespread changes to improve support for different countries and languages (locales).
-
-* The only versions available are for Spanish readers and Italian readers. Orderchecker is not included, and the orders themselves are still in English.
+**The latest version is 1.16.3, released on April 18, 2018.**
+   * A new installer for Windows [http://middleearthgames.com/software/joverseer/joverseer-setup-1.16.3.exe], and write access to the install directory is not needed when *running* jOverseer. Hence the install to Program Files directory should now work OK.
+   * JOverseer program update checks can now be performed on-demand, which is much less confusing for everyone (they used to be limited to once every two weeks). The function is available under the Help menu.		 
 		
-* OrderChecker is now packaged as a single java .jar file. If you tweaked the data files that it used then you will need to update the orderchecker.jar file.
-
 See the Changelog for more details of bugs fixed.
 
 **Updating**
@@ -26,7 +21,7 @@ To spot new versions, the updater will visit the RSS feed http://www.middleearth
 If it finds a new version, then it will notify you, show you what's changed and ask if you want to update. If you do, then it will download and install it.
 Updates are currently about 2MB instead of the 15MB for the full install.
 
-JOverseer now **requires at least** java version 1.6 (confusingly also known as java 6). java 1.8 (java 8) is preferred.
+JOverseer now **requires at least** java version 1.6 (confusingly also known as java 6). java 1.9 (java 9) is preferred.
 
 
 **Running**
@@ -77,4 +72,4 @@ To join the group please email me (m s c o o n @ g m a i l . c o m), Brad Brunet
 
 
 
-_Last update: 11 March 2014, Dave Spring_
+_Last update: 18 April 2018, Dave Spring_
