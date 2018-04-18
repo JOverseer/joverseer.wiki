@@ -10,7 +10,7 @@ Due to abuse, Google Code no longer permits new downloads.
 The source code is still hosted here, but from now on downloads will be found at http://www.middleearthgames.com/gamingsoftware/.
 
 **The latest version is 1.16.3, released on April 18, 2018.**
-   * A new installer for Windows [http://middleearthgames.com/software/joverseer/joverseer-setup-1.16.3.exe], and write access to the install directory is not needed when *running* jOverseer. Hence the install to Program Files directory should now work OK.
+   * A new installer for Windows http://middleearthgames.com/software/joverseer/joverseer-setup-1.16.3.exe, and write access to the install directory is not needed when *running* jOverseer. Hence the install to Program Files directory should now work OK.
    * JOverseer program update checks can now be performed on-demand, which is much less confusing for everyone (they used to be limited to once every two weeks). The function is available under the Help menu.		 
 		
 See the Changelog for more details of bugs fixed.
