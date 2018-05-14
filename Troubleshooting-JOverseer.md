@@ -4,6 +4,8 @@ The about box shows the version, as something like
 Version: 1.16.2
 
 Click 'OK' or close the about box to continue.
+# I updated jOverseer but it no longer works.
+If you get a dialog window complaining about an unsupported java version and a number like 51 or 52. You have an old version of java which is no longer receiving security updates. Install the latest version of java for your computer from http://java.com . JOverseer should then work ok.
 
 # Where is jOverseer Installed?
 In windows, it is typically installed in
