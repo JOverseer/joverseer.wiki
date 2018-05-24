@@ -25,3 +25,5 @@ The map displays various kinds of information. More specifically, each hex displ
 The following figure shows some of this information:
 
 ![hex example](images/jov.map.hex-display.jpg)
+
+This page is referenced from jOverseer as MapInfo.
