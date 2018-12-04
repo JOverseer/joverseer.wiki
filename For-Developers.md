@@ -1,3 +1,5 @@
+![appveyor build status](https://ci.appveyor.com/project/myaccount/myproject/branch/master)
+
 # Continuous Integration
 The master branch is now monitored by [TavisCI](https://travis-ci.org/JOverseer/joverseer) for linux and mac builds, and [Appveyor](https://ci.appveyor.com/project/GnarlyDave/joverseer) for windows.
 
