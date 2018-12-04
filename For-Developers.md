@@ -1,4 +1,4 @@
-![appveyor build status](https://ci.appveyor.com/api/projects/status/github/gruntjs/grunt?branch=master&svg=true)
+![appveyor build status](https://ci.appveyor.com/api/projects/status/github/gruntjs/grunt?branch=master&svg=true) ![travisci](https://travis-ci.org/JOverseer/joverseer.svg?branch=master)
 
 # Continuous Integration
 The master branch is now monitored by [TavisCI](https://travis-ci.org/JOverseer/joverseer) for linux and mac builds, and [Appveyor](https://ci.appveyor.com/project/GnarlyDave/joverseer) for windows.
