@@ -28,13 +28,15 @@ If you have any issues with getting the jOverseer installer running check out [[
 ### Install
   1. jOverseer is **not** available from the Mac Store. (Apple insist on developers bundling a large java runtime with their java applications)
   1. Check that 'Gatekeeper' on your computer has permission to install software from 'anywhere'. You can change it back after you have installed jOverseer.
-    1. Open the System Preferences window — click the Apple icon at the top-left corner of your screen or click the System Preferences icon on your dock.
-    2. Click the Security & Privacy icon.
-    3. If the section 'Allow apps downloaded from' option is set to 'Anywhere' then you don't need to do any more, so close the window and skip to downloading the file.
-    4. Otherwise, Click on the lock icon at the bottom left of the window, and enter your password.
-    5. Then Click on the 'Anywhere' option.
+     1. Open the System Preferences window — click the Apple icon at the top-left corner of your screen or click the System Preferences icon on your dock.
+     1. Click the Security & Privacy icon.
+     1. If the section 'Allow apps downloaded from' option is set to 'Anywhere' then you don't need to do any more, so close the window and skip to downloading the file.
+     1. Otherwise, Click on the lock icon at the bottom left of the window, and enter your password.
+     1. Then Click on the 'Anywhere' option.
   1. Download the package file [jOverseer1.16.0.pkg](http://www.middleearthgames.com/software/joverseer/jOverseer-1.16.0.pkg)
   1. Click on the download package, and it should install.
+     1. A window may appear, complaining that joverseer is from an unidentified develope. This is expected. If you are offered a button marked 'open' then click on it.
+     1. If you are only offered a 'cancel' button, then click it and try again by Clicking on the download package while pressing the Ctrl key.
   1. The installer will see if you have a suitable version of java installed, and will let you know if you need to download and install one.
 
 ## Starting
