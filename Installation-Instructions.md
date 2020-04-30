@@ -4,7 +4,7 @@ _These instructions apply to version 1.0.12 and later_
 
 Java version 1.6 (aka 'Java 6') or later is required. Later versions of java work fine and are preferred.
 You can download java for your computer [here](http://www.java.com).
-
+If you have any issues with getting the jOverseer installer running check out [[Troubleshooting Installation on Windows]]
 
 ## Windows
 ### Install
