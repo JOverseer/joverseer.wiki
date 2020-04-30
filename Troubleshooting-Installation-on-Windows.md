@@ -1,4 +1,4 @@
-When you a fresh version of Joverseer installer is released you may get an error message saying "shell execute code failed 235 attributes inconsistent" or similar when trying to run the initial installer download from chrome.
+When a fresh version of Joverseer installer is released you may get an error message saying "shell execute code failed 235 attributes inconsistent" or similar when trying to run the initial installer download from chrome.
 
 If you then try browsing to the installer file in the download folder you may still get an error message saying
 Windows cannot access the specified device, path, or file. You may not have the appropriate permissions to access the item.
