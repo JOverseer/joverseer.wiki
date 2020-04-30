@@ -35,7 +35,7 @@ If you have any issues with getting the jOverseer installer running check out [[
      1. Then Click on the 'Anywhere' option.
   1. Download the package file [jOverseer1.16.0.pkg](http://www.middleearthgames.com/software/joverseer/jOverseer-1.16.0.pkg)
   1. Click on the download package, and it should install.
-     1. A window may appear, complaining that joverseer is from an unidentified develope. This is expected. If you are offered a button marked 'open' then click on it.
+     1. A window may appear, complaining that joverseer is from an unidentified developer. This is expected. If you are offered a button marked 'open' then click on it.
      1. If you are only offered a 'cancel' button, then click it and try again by Clicking on the download package while pressing the Ctrl key.
   1. The installer will see if you have a suitable version of java installed, and will let you know if you need to download and install one.
 
@@ -43,3 +43,7 @@ If you have any issues with getting the jOverseer installer running check out [[
  Just Click on the jOverseer icon, found under 'Other' in the Launchpad.
 
  Now you can go back and set Gatekeeper to 'Allow only apps downloaded from' a more secure option.
+
+## Uninstalling
+ Because the App hasn't come from the App Store, you can't just drag the jOverseer icon from the LaunchApp screen to trash to uninstall.
+ You must use Finder to locate jOverseer.app in the top level Applications directory and delete it from there, by draging to trash or Ctrl-Click->Move to Trash.
