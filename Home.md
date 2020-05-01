@@ -9,8 +9,8 @@ JOverseer is a desktop application which aims to assist players of the Middle Ea
 Due to abuse, Google Code no longer permits new downloads.
 The source code is still hosted here, but from now on downloads will be found at http://www.middleearthgames.com/gamingsoftware/.
 
-**The latest version is 1.16.3, released on April 18, 2018.**
-   * A new installer for Windows http://middleearthgames.com/software/joverseer/joverseer-setup-1.16.3.exe, and write access to the install directory is not needed when *running* jOverseer. Hence the install to Program Files directory should now work OK.
+**The latest version is 1.16.17, released on April 29, 2020.**
+   * A new installer for Windows http://middleearthgames.com/software/joverseer/joverseer-setup-1.16.17.exe, and write access to the install directory is not needed when *running* jOverseer. Hence the install to Program Files directory should now work OK.
    * JOverseer program update checks can now be performed on-demand, which is much less confusing for everyone (they used to be limited to once every two weeks). The function is available under the Help menu.		 
 		
 See the Changelog for more details of bugs fixed.
@@ -21,7 +21,7 @@ To spot new versions, the updater will visit the RSS feed http://www.middleearth
 If it finds a new version, then it will notify you, show you what's changed and ask if you want to update. If you do, then it will download and install it.
 Updates are currently about 2MB instead of the 15MB for the full install.
 
-JOverseer now **requires at least** java version 1.6 (confusingly also known as java 6). java 1.9 (java 9) is preferred.
+JOverseer now **requires at least** java version 1.8 (confusingly also known as java 8). java 1.11 (java 11) is preferred.
 
 
 **Running**
