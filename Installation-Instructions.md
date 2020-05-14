@@ -1,8 +1,6 @@
 # Installation Instructions #
 
-_These instructions apply to version 1.0.12 and later_
-
-Java version 1.6 (aka 'Java 6') or later is required. Later versions of java work fine and are preferred.
+JOverseer is built for Java version 1.8 (aka 'Java 8') or later. Later versions of java work fine and are preferred.
 You can download java for your computer [here](http://www.java.com).
 If you have any issues with getting the jOverseer installer running check out [[Troubleshooting Installation on Windows]]
 
