@@ -56,11 +56,11 @@ This approach was chosen for its simplicity, as it requires minimum additional c
 Reading information from the files that contain the turn results is responsibility of the `org.joverseer.support.readers` package, and in particular of the `org.joverseer.support.readers.xml.TurnXmlReader` and `org.joverseer.support.readers.pdf.TurnPdfReader` (the former reads the xml files, the latter the pdf files). The Xml file reader uses Apache Digester to translate the xml into java objects, and then use these java objects to populate the game's domain model. The Pdf file reader first parses the pdf into an xml document, then uses Apache Digester to translate this xml document into java objects, and then uses these objects to augment the information already read from the xml files. **The Xml reader must precede the Pdf reader, otherwise the results are undefined - the pdf reader only works properly if the turn is already populated with information from the xml files**.
 
 There is also the `NewXmlReader`, which was intended to read the new xml format, but is not finished (as neither is the new xml format).
+Well it may not be finished, but it's been in use for years. The PDFs are now mostly used to make the text available when you press the 'view pdf' action.
 
 There is also the `OrderFileReader` and `OrderTextReader`, which parse order files or order reports and adds the orders to the game information.
 
 ## User Interface ##
-
 The user interface consists of mainly three parts:
   1. The Map
   1. The Current Hex View
@@ -89,6 +89,13 @@ The standard functionality provided is:
   * The ability to show the nation either by number or by nation name (provided the object implements the IBelongsToNation interface).
 
 The standard functionality also allows the developer to easily implement additional information panes, by overriding some of the methods of `ItemListView` and `ItemTableModel`.
+
+## Implementation Technologies ##
+The user interface is implemented using java Swing as the foundation, and the Spring Rich Client Platform in concert with some JIDE components. 
+Although the Spring RCP is moribund, the Spring Framework is still more popular than ever.
+As a developer you don't get a GUI builder. It's all done in code!
+
+The future direction is probably to migrate each view to javaFX or a web based framework.
 
 ## The Application Context ##
 
@@ -128,3 +135,16 @@ For instance, when an order is changed, the `OrderChangedEvent` is fired. This e
   * The Economy Calculator, to update the cost of orders, if needed
 
 The events are declared in `org.joverseer.ui.LifecycleEventsEnum`.
+
+## Order Checker ##
+The original java program: orderchecker has been included within jOverseer, under the Files->Check Orders menu item.
+The Order Editor View and it's subeditors, have some separate order validation code.
+
+As OrderChecker is/was a standalone java (swing) GUI .jar file, 'owned' by someone else, the integration within jOverseer is complicated and messy.
+
+Historically, the integration worked by using reflection to hook into the orderchecker GUI and intercept the dialogue windows that popped up.
+So JO massages the domain data for the relevant turn, and invokes the main() function with the data. The OrderChecker rules engine then kicks in, running a number of passes over the orders. Each pass can request extra information from the user, if the order is still considered ambiguous. This results in the tabbed dialog window appearing, asking the user about commanders and resources etc., even when JO could answer most of the questions.
+
+Finally the tree view appears with the traffic-light statuses, which get cached for JO's order entry view.
+
+More recently, because of the ridiculous pain of debugging orderchecker integration problems, the reflection has been ditched but the UI hooking method remains.
