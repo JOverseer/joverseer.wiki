@@ -1,11 +1,15 @@
 # The jOverseer screen looks corrupt.
 There have been some reports that specific versions of nVidia graphics drivers on Windows cause problems.
-The symptoms are odd drawing problems, like multiple overlapping frames.
-try starting jOverseer without Direct3D usage for Java2D drawing, editing joverseer.bat to be:
 
-java -Xmx512M -jar joverseer.jar -Djava.net.preferIPv4Stack=true -Dsun.java2d.d3d=false %1
+The symptoms are odd drawing problems, like multiple overlapping frames.
+
+Try starting jOverseer without Direct3D usage for Java2D drawing.
+
+Use the batchfile joverseer-no3D.bat.
 
 https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/55070/19038-drivers-cause-distorted-video-in-java-apps/
+
+https://docs.oracle.com/javase/7/docs/technotes/guides/2d/flags.html
 
 # How do I find out which version of jOverseer I have running?
 When jOverseer is running, select the Menu item 'Help' and then 'About'. The keyboard shorcut is Alt-H, A .
