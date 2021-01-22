@@ -1,3 +1,8 @@
+# The jOverseer screen looks corrupt.
+There have been some reports that specific versions of nVidia graphics drivers on Windows cause problems.
+The symptoms are odd drawing problems, like multiple overlapping frames.
+Try updating your nVidia graphics drivers, or reverting to an earlier version.
+
 # How do I find out which version of jOverseer I have running?
 When jOverseer is running, select the Menu item 'Help' and then 'About'. The keyboard shorcut is Alt-H, A .
 The about box shows the version, as something like
@@ -34,10 +39,12 @@ Sometimes you may want to force an update.
     `jOverseerUpdater.exe`
 which will unconditionally download the latest update.
 
-
 If none of those work, then check that the RSS feed has published the latest, and that the preferences are set to the correct RSS feed.
 The main feed is
 https://www.middleearthgames.com/software/joverseer/feed.xml
+
+Note that the world+dog moved away from http:// to https:// circa 2020 and as a result, if any of the update addresses are on the old http://, then various bits of windows/java/anti-virus/web-libraries, can leap in and try to redirect to https://, which make java confused and refuse to connect.
+At version about 1.16.17+ JO will automatically re-write the links to be https://, but if you are on an older version then you will have to change the links manually in Preferences to fix the auto-update.
 
 # I want to revert to an older version.
 If you have a show-stopping problem and want to go back to an older version of jOverseer until a fix is available, then it may be possible. A limited number of older updates are available.
