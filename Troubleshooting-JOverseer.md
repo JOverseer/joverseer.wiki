@@ -2,6 +2,7 @@
 There have been some reports that specific versions of nVidia graphics drivers on Windows cause problems.
 The symptoms are odd drawing problems, like multiple overlapping frames.
 Try updating your nVidia graphics drivers, or reverting to an earlier version.
+or turning off Direct3D usage for Java2D drawing.
 https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/55070/19038-drivers-cause-distorted-video-in-java-apps/
 
 # How do I find out which version of jOverseer I have running?
