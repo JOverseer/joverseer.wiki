@@ -56,6 +56,6 @@ JOverseer offers several other advanced features to help the player.
 ## Current Status ##
 JOverseer first beta version was made available in May 2007. JOverseer was officially released on June 23, 2008.
 
-Currently it supports 1650, 2950, BOFA, Untold War and FA games.
+It supports CME, Kin-Strife, 1650, 2950, BOFA, Untold War and 1000(FA) games.
 
-JOverseer was origninally developed by Marios Skounakis.
+JOverseer was originally developed by Marios Skounakis.
