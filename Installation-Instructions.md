@@ -1,8 +1,8 @@
 # Installation Instructions #
 
-JOverseer is built for Java version 8 (previously known as version 1.8) or later. Later versions of java work fine* and are preferred.
+JOverseer is built for Java version 8 (previously known as version 1.8) or later. Later versions of java work fine and are preferred.
 You can download java for your computer from oracle [here](https://www.java.com).
-Oracle have changed their licensing terms, but you can still use it 'free' since jOverseer isn't being used for profit.
+Oracle have changed their licensing terms, but java is still 'free' for non-commercial use. 
 
 If you feel that you can't agree to their terms, jOverseer works fine with other implementations of java, such as [OpenJDK](https://adoptopenjdk.net/).
 
