@@ -1,12 +1,16 @@
 # Installation Instructions #
 
-JOverseer is built for Java version 1.8 (aka 'Java 8') or later. Later versions of java work fine and are preferred.
-You can download java for your computer [here](http://www.java.com).
-If you have any issues with getting the jOverseer installer running check out [[Troubleshooting Installation on Windows]]
+JOverseer is built for Java version 8 (previously known as version 1.8) or later. Later versions of java work fine* and are preferred.
+You can download java for your computer from oracle [here](https://www.java.com).
+Oracle have changed their licensing terms, but you can still use it 'free' since jOverseer isn't being used for profit.
+
+If you feel that you can't agree to their terms, jOverseer works fine with other implementations of java, such as [OpenJDK](https://adoptopenjdk.net/).
+
+If you have any issues with getting the jOverseer installer running check out [[Troubleshooting Installation on Windows]].
 
 ## Windows
 ### Install
-  Download and run the setup program [joverseer-setup-1.16.0.exe](http://www.middleearthgames.com/software/joverseer/joverseer-setup-1.16.0.exe).
+  Download and run the setup program [joverseer-setup-1.23.0.exe](http://www.middleearthgames.com/software/joverseer/joverseer-setup-1.23.0.exe).
   It installs in C:\Program Files\
 
 ### Starting
