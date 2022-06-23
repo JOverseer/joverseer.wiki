@@ -29,6 +29,8 @@ The **`TurnElementsEnum`** enumerates all objects that are storable in the turn'
 The **`GameHolder`** class provides static access to the currently loaded game. So, to get all characters located at 3120 for the current turn of the game, one can use:
 `GameHolder.instance().getGame().getTurn().getContainer(TurnElementsEnum.Character).findAllByProperty("hexNo", 3120)`
 
+but ideally the game holder should be injected into the class.
+
 ### Interfaces ###
 
 There are some standard interfaces that all domain objects implement. These are:
@@ -99,7 +101,7 @@ The future direction is probably to migrate each view to javaFX or a web based f
 
 ## The Application Context ##
 
-The application context is a concept introduced by the Spring Right Client framework. Basically it is a set of xml files where the basic objects and windows of the application are defined. For instance, the map renderers are defined in these xml files. Also, all windows are defined there.
+The application context is a concept introduced by the Spring Rich Client framework. Basically it is a set of xml files where the basic objects and windows of the application are defined. For instance, the map renderers are defined in these xml files. Also, all windows are defined there.
 
 These xml files are located in the /resources/ctx folder. They are:
   * jideApplicationContext.xml: Defines the basic application beans
@@ -112,7 +114,7 @@ Also, the structure of the application menus is defined in /resources/ui/command
 
 ## Preferences ##
 
-JOverseer uses the standard Java preferences mechanism to store user preferences. In windows there are stored in the user's profile in the registry. However, JOverseer uses the org.joverseer.preferences package to wrap the standard mechanism.
+JOverseer uses the standard Java preferences mechanism to store user preferences. In windows they are stored in the user's profile in the registry. However, JOverseer uses the org.joverseer.preferences package to wrap the standard mechanism.
 
 Access to preferences is via tha `PreferenceRegistry` singleton class. The set of preferences is declared in the preferences-context.xml, so that each preference has a name and a default value, which is returned if no value is found in the registry.
 
