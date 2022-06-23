@@ -1,13 +1,13 @@
 ## JOverseer is powered by: ##
   * **Spring framework** (http://projects.spring.io/spring-framework/)
 
-  * **Spring Rich Client Project** (http://spring-rich-c.sourceforge.net/1.1.0/index.html)
+  * **Spring Rich Client Project** (https://github.com/springrichclient/springrcp)(http://spring-rich-c.sourceforge.net/1.1.0/index.html)
 
   * **JIDE** (http://www.jidesoft.com)
 
-  * **JIDE Spring Rich Client Integration** (https://jide-springrcp.dev.java.net/)
+  * **JIDE Spring Rich Client Integration** (https://www.openhub.net/p/jide-springrcp)
 
-  * **PDFBox** (http://www.pdfbox.org)
+  * **PDFBox** (https://pdfbox.apache.org/)
 
   * **txt2xml** (http://txt2xml.sourceforge.net)
 
