@@ -1,4 +1,6 @@
-Page update in progress
+For a player friendly version of the troubleshooting guide visit https://www.middleearthgames.com/joverseer-troubleshooting/
+
+The more technical version remains below
 
 
 # The jOverseer screen looks corrupt.
