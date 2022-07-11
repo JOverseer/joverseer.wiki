@@ -2,6 +2,14 @@
 
 JOverseer is a desktop application which aims to assist players of the Middle Earth PBM game (http://www.middleearthgames.com).
 
+The player facing 'help' for the usage of Joverseer is now hosted here 
+https://www.middleearthgames.com/joverseer-troubleshooting/
+
+If you make changes that would need an edit to the player facing 'help' please get in touch with me@middleearthgames.com to organise that.
+
+
+
+
 ![joverseer screenshot](wiki/images/jov.joverseer.jpg)
 
 **Downloading**
