@@ -7,30 +7,21 @@ https://www.middleearthgames.com/joverseer-troubleshooting/
 
 If you make changes that would need an edit to the player facing 'help' please get in touch with me@middleearthgames.com to organise that.
 
-
-
-
 ![joverseer screenshot](wiki/images/jov.joverseer.jpg)
 
 **Downloading**
+Although the source code is still hosted here, the official downloads will be found at http://www.middleearthgames.com/gamingsoftware/.
 
-Due to abuse, Google Code no longer permits new downloads.
-The source code is still hosted here, but from now on downloads will be found at http://www.middleearthgames.com/gamingsoftware/.
-
-**The latest version is 1.16.17, released on April 29, 2020.**
-   * A new installer for Windows http://middleearthgames.com/software/joverseer/joverseer-setup-1.16.17.exe, and write access to the install directory is not needed when *running* jOverseer. Hence the install to Program Files directory should now work OK.
-   * JOverseer program update checks can now be performed on-demand, which is much less confusing for everyone (they used to be limited to once every two weeks). The function is available under the Help menu.		 
-		
+**The latest version is 1.18.0, released on August 11, 2022.**
 See the Changelog for more details of bugs fixed.
 
 **Updating**
 
 To spot new versions, the updater will visit the RSS feed http://www.middleearthgames.com/software/joverseer/feed.xml once a week.
 If it finds a new version, then it will notify you, show you what's changed and ask if you want to update. If you do, then it will download and install it.
-Updates are currently about 2MB instead of the 15MB for the full install.
+Updates are currently about 2MB instead of the 35MB for the full install.
 
-JOverseer now **requires at least** java version 1.8 (confusingly also known as java 8). java 1.11 (java 11) is preferred.
-
+JOverseer now installs a minimal version of the free open-jdk java.
 
 **Running**
 
@@ -39,9 +30,7 @@ Windows users can now run **jOverseer.exe** which replaces the old batch file an
 
 **Mailing Lists - Getting Involved**
 
-To ask questions, offer suggestions, or report bugs please use the [JOverseer Yahoo Group](http://games.groups.yahoo.com/group/JOverseer/). 
-To join the group please email me (m s c o o n @ g m a i l . c o m), Brad Brunet or Clint Oldridge, or submit a request to join at the group page.
-
+To ask questions, offer suggestions, or report bugs please use the mepbm forums or discord server as a first choice. (see http://www.middleearthgames.com/ for the contact details)
 
 **Read the Documentation - Wiki Pages**
 
@@ -80,4 +69,4 @@ To join the group please email me (m s c o o n @ g m a i l . c o m), Brad Brunet
 
 
 
-_Last update: 18 April 2018, Dave Spring_
+_Last update: 11 August 2022, Dave Spring_
