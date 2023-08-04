@@ -14,7 +14,7 @@ Version 1.18.8 rejigs the joverseer.bat file so that you can turn on the workaro
 
 a) supplying a parameter to the jOverseer.bat file … so that the shortcut hopefully doesn’t get overwritten during an update.
 
-b) checks for the presence of the file ‘DontUse3D.txt’ in the same directory as joverseer. This file is not in the list of files updated, so should persiste between updates/re-installs. You will need admin permissions to create the file. The contents of the file doesn’t matter.
+b) checks for the presence of the file ‘DontUse3D.txt’ in the same directory as joverseer. This file is not in the list of files updated, so should persist between updates/re-installs. You will need admin permissions to create the file. The contents of the file doesn’t matter.
 
 ## The drawing bug came back after an update!
 1. We currently don’t have a way to detect the graphics glitch without human eyeballs… and we’re not sure how to agravate it.
