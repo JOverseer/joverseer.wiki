@@ -8,8 +8,20 @@ There have been some reports that specific versions of nVidia graphics drivers o
 
 The symptoms are odd drawing problems, like multiple overlapping frames.
 
-Try starting jOverseer without Direct3D usage for Java2D drawing.
+## Try starting jOverseer without Direct3D usage for Java2D drawing.
 
+Version 1.18.8 rejigs the joverseer.bat file so that you can turn on the workaround, either by
+
+a) supplying a parameter to the jOverseer.bat file … so that the shortcut hopefully doesn’t get overwritten during an update.
+
+b) checks for the presence of the file ‘DontUse3D.txt’ in the same directory as joverseer. This file is not in the list of files updated, so should persiste between updates/re-installs. You will need admin permissions to create the file. The contents of the file doesn’t matter.
+
+## The drawing bug came back after an update!
+1. We currently don’t have a way to detect the graphics glitch without human eyeballs… and we’re not sure how to agravate it.
+2. At update time, we don’t know that you are using the workaround, so we can’t re-implement it. That’s why the update process may reset you back to the broken behaviour.
+3. The joverseer.exe java options are not explicitly tied to the same options in the *.bat files, so they may be out of step. And sometimes we’ve had the no3D options being set by default.
+
+## previous instructions using joverseer-no3D.bat
 Use the batchfile joverseer-no3D.bat:
 
 update or install 1.16.19 or later.
@@ -18,7 +30,7 @@ select properties,
 change the Target to "C:\Program Files (x86)\JOverseer\joverseer-no3D.bat"
 press Apply and OK buttons.
 double clicking on the joverseer Icon will startup without the 3d options.
-references:
+## references:
 https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/55070/19038-drivers-cause-distorted-video-in-java-apps/
 https://docs.oracle.com/javase/7/docs/technotes/guides/2d/flags.html
 
@@ -28,10 +40,15 @@ The about box shows the version, as something like
     `Version: 1.16.2`
 
 Click 'OK' or close the about box to continue.
-# I updated jOverseer but it no longer works.
-If you get a dialog window complaining about an unsupported java version and a number like 51 or 52. You have an old version of java which is no longer receiving security updates. Install the latest version of java for your computer from http://java.com . JOverseer should then work ok.
+# I updated jOverseer but it seems java no longer works.
+If you get a dialog window complaining about an unsupported java version and a number like 51 or 52. You have an old version of java which is no longer receiving security updates.
 
+If you install JOverseer from the installer files (about 40MB size) then you get a trimmed version of java that has been tested to work with JOverseer.
 
+We recommend installing the latest long term java release from https://adoptium.net/en-GB/ which is free.
+Oracle's confusing marketing, monetising and packaging forces us to avoid recommending their version of Java.
+
+If you want to use your own specific version of java instead, then set environment variable JAVA_HOME or take a look at the options available in joverseer.bat .
 
 # Where is jOverseer Installed?
 In windows, it is typically installed in
