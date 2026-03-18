@@ -5,7 +5,7 @@ JOverseer is a desktop application which aims to assist players of the Middle Ea
 The player facing 'help' for the usage of Joverseer is now hosted here 
 https://www.gamesystems.com/joverseer-troubleshooting/
 
-If you make changes that would need an edit to the player facing 'help' please get in touch with me@middleearthgames.com to organise that.
+If you make changes that would need an edit to the player facing 'help' please get in touch with gsi@gamesystems.com to organise that.
 
 ![joverseer screenshot](wiki/images/jov.joverseer.jpg)
 
