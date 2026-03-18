@@ -1,23 +1,23 @@
 ## Description ##
 
-JOverseer is a desktop application which aims to assist players of the Middle Earth PBM game (http://www.middleearthgames.com).
+JOverseer is a desktop application which aims to assist players of the Middle Earth PBM game http://www.gamesystems.com.
 
 The player facing 'help' for the usage of Joverseer is now hosted here 
-https://www.middleearthgames.com/joverseer-troubleshooting/
+https://www.gamesystems.com/joverseer-troubleshooting/
 
 If you make changes that would need an edit to the player facing 'help' please get in touch with me@middleearthgames.com to organise that.
 
 ![joverseer screenshot](wiki/images/jov.joverseer.jpg)
 
 **Downloading**
-Although the source code is still hosted here, the official downloads will be found at http://www.middleearthgames.com/gamingsoftware/.
+Although the source code is still hosted here, the official downloads will be found at http://www.gamesystems.com/gamingsoftware/.
 
-**The latest version is 1.18.0, released on August 11, 2022.**
+**The latest version is 1.19.01, released on September 11, 2025.**
 See the Changelog for more details of bugs fixed.
 
 **Updating**
 
-To spot new versions, the updater will visit the RSS feed http://www.middleearthgames.com/software/joverseer/feed.xml once a week.
+To spot new versions, the updater will visit the RSS feed http://www.gamesystems.com/software/joverseer/feed.xml once a week.
 If it finds a new version, then it will notify you, show you what's changed and ask if you want to update. If you do, then it will download and install it.
 Updates are currently about 2MB instead of the 35MB for the full install.
 
@@ -30,7 +30,7 @@ Windows users can now run **jOverseer.exe** which replaces the old batch file an
 
 **Mailing Lists - Getting Involved**
 
-To ask questions, offer suggestions, or report bugs please use the mepbm forums or discord server as a first choice. (see http://www.middleearthgames.com/ for the contact details)
+To ask questions, offer suggestions, or report bugs please use the mepbm forums or discord server as a first choice. (see http://www.gamesystems.com/ for the contact details)
 
 **Read the Documentation - Wiki Pages**
 
@@ -46,7 +46,7 @@ To ask questions, offer suggestions, or report bugs please use the mepbm forums 
   * the Spring RCP (http://www.springframework.org/spring-rcp)
   * JIDE (http://www.jidesoft.com)
   * JIDE Spring Rich Client Integration (https://jide-springrcp.dev.java.net/)
-  * PDFBox (http://www.pdfboxorg)
+  * PDFBox (http://www.pdfbox.org)
   * txt2xml (http://txt2xml.sourceforge.net)
   * the Eclipse icon set (http://www.eclipse.org)
   * Apache Digester
@@ -54,6 +54,7 @@ To ask questions, offer suggestions, or report bugs please use the mepbm forums 
 **Developed by:**
 
   * Marios Skounakis
+  * Sam Terrett
   * Dave Spring (current maintainer)
 
 **Special thanks to:**
@@ -69,4 +70,4 @@ To ask questions, offer suggestions, or report bugs please use the mepbm forums 
 
 
 
-_Last update: 11 August 2022, Dave Spring_
+_Last update: 18 March 2026, Dave Spring_
